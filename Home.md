@@ -1,3 +1,8 @@
+**By**
+
+Stephen Woolums
+Jordan McKinney
+
 **Lab Goal** 
 
 In this lab our goal was to create and android app using the MIT AI2 android/windows app. 
