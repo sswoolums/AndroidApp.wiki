@@ -19,3 +19,4 @@ Next we set a parameter that wasn't to be exceeded by the magnitude.
 The step after that was outputting to the phone owner a message that allowed them to dismiss an alert if a false alarm was detected.
 Finally, if the alert wasn't dismissed then a text message would automatically be sent to a designated user.
 From here we tested the app several times to ensure its functionality. 
+![](https://github.com/sswoolums/AndroidApp/blob/master/20190401_190927.jpg)
