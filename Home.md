@@ -29,3 +29,7 @@ Finally, if the alert wasn't dismissed then a text message would automatically b
 
 From here we tested the app several times to ensure its functionality. 
 ![](https://github.com/sswoolums/AndroidApp/blob/master/20190401_190927.jpg)
+
+**The IAI File**
+
+https://github.com/sswoolums/AndroidApp/blob/master/Lab10.aia
